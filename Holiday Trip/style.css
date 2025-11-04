@@ -1,0 +1,26 @@
+body {
+    background: #f8f9fb;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.progress {
+    height: 14px;
+}
+
+.list-group-item {
+    border: 0;
+    border-bottom: 1px solid rgba(0,0,0,.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-packed {
+    text-decoration: line-through;
+    color: gray;
+}
+
